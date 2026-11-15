@@ -1,6 +1,10 @@
 # Textbox Fixes
 
-[![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/bX4RzunsxC)
+[![Join Discord](https://swml.kivts.net/brand/badges/dark/discord.svg)](https://discord.gg/bX4RzunsxC)
+[![Requires SWML](https://swml.kivts.net/brand/badges/dark/requires-swml.svg)](https://github.com/kiVts/swml/releases/latest)
+[![SWML website](https://swml.kivts.net/brand/badges/dark/website.svg)](https://swml.kivts.net/)
+[![GitHub releases](https://swml.kivts.net/brand/badges/dark/github.svg)](https://github.com/kiVts/textbox_fixes/releases)
+[![Support on Buy Me a Coffee](https://swml.kivts.net/brand/badges/dark/coffee.svg)](https://buymeacoffee.com/kivts)
 
 Fixes text boxes where long names become difficult to read, lines disappear, or the cursor goes outside the field.
 
@@ -9,7 +13,6 @@ Display Name and other text properties get a larger box below their label, with 
 Vehicle save names stay on one line. The text scrolls horizontally as you move the cursor, keeping both the text and cursor inside the field.
 
 Text size and the height of the larger boxes can be changed in the mod's settings. Text defaults to 80% size. Restart the game after changing these settings.
-
 
 It will eventually get merged into one QOL mod with other features.
 
@@ -36,9 +39,3 @@ I also recommend installing [No Crash Uploads](https://github.com/kiVts/no_crash
 ## Changelog
 
 0.1.2: Adds scrolling text fields, keeps text and cursors inside their boxes, and blocks editor controls while typing. Includes adjustable text size and compact multiline boxes.
-
-Like what I do?
-
-<a href="https://buymeacoffee.com/kivts">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="120" alt="Buy Me a Coffee">
-</a>
